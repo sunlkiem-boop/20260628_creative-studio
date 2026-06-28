@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+*.app/
+*.log
+data/creatives/*
+data/metadata/*
+data/views/*
+data/formula/*
+data/sessions/*
+data/diagnostics/*
+data/memory/*
+!data/**/.gitkeep

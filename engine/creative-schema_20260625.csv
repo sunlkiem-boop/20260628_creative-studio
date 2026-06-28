@@ -1,0 +1,87 @@
+schema_type,field_name,definition,input_type,example
+static_image,creative_id,Unique creative identifier,free_text,ad_001
+static_image,brand_or_account,Brand/account name if available,free_text,Brand X
+static_image,product_or_offer,"Product, service, or offer visible/known",free_text,collagen powder / checking account / car insurance
+static_image,category,Broad category,free_text,"beauty, fintech, food, insurance, app, retail"
+static_image,platform,Platform/source,dropdown,"Meta, TikTok, YouTube, Pinterest, Display, Other"
+static_image,format,Creative format,dropdown,"static_image, carousel_frame, screenshot, display_banner, landing_page_section, other"
+static_image,aspect_ratio,Observed aspect ratio,dropdown,"9:16, 4:5, 1:1, 16:9, other"
+static_image,primary_subject,Most visually dominant subject,dropdown,"product, person, text, environment, object/prop, before_after, mixed"
+static_image,product_visibility,How visible the product/service is,dropdown,"none, implied, partial, clear, hero"
+static_image,human_presence,Human visibility,dropdown,"none, face, hands_only, body_no_face, full_body, multiple_people"
+static_image,setting,Observed setting/background,dropdown,"studio, home, kitchen, bathroom, car, office, outdoor, retail, gym, abstract, unclear"
+static_image,props_present,Real-world props visible,free_text,coffee cup; laptop; fruit; car; phone
+static_image,prop_naturalness,How organic props feel,dropdown,"none, organic, semi_staged, staged"
+static_image,camera_style,Apparent capture style,dropdown,"phone_snapshot, selfie, handheld, tripod, studio, screenshot, graphic_design, mixed"
+static_image,visual_polish,Production feel,dropdown,"raw, realistic_polished, polished, studio, artificial/AI-looking"
+static_image,dominant_color_1_hex,Most dominant color hex,hex,#FFFFFF
+static_image,dominant_color_2_hex,Second dominant color hex,hex,#6D3FD1
+static_image,dominant_color_3_hex,Third dominant color hex,hex,#F5B82E
+static_image,color_temperature,Overall color temperature,dropdown,"warm, cool, neutral, mixed"
+static_image,saturation,Overall saturation,dropdown,"muted, natural, vibrant, neon"
+static_image,contrast,Overall contrast,dropdown,"low, medium, high"
+static_image,main_text_exact,"Largest / headline text, transcribed word-for-word. Use line breaks if needed.",exact_text,Don't be the dad with the expensive car insurance.
+static_image,sub_text_exact,"Supporting smaller visible text, transcribed word-for-word. Use line breaks if needed.",exact_text,Drivers are saving up to $610/year by comparing rates in minutes.
+static_image,cta_text_exact,"Button/CTA text, word-for-word",exact_text,Call now for free quotes
+static_image,all_visible_text_exact,"All visible text in the creative, word-for-word; include > before main text if useful",exact_text,"> Main headline
+Subtext
+CTA"
+static_image,text_density,Amount of text,dropdown,"none, low, medium, high"
+static_image,message_type,Primary message strategy,dropdown,"benefit_led, problem_solution, offer_led, social_proof, educational, comparison, testimonial, routine_integration, authority_led, urgency_led"
+static_image,core_claim,Plain-language summary of what the ad claims,free_text,Save money by switching / improve skin / simplify workflow
+static_image,benefit_type,Main benefit category,dropdown,"save_money, save_time, convenience, quality, performance, beauty, health/wellness, safety/security, status, entertainment, other"
+static_image,proof_type,Main proof mechanism,dropdown,"none, number, review/rating, testimonial, customer_count, expert, certification, demo, before_after, comparison"
+static_image,numbers_used_exact,Numbers shown exactly as written,exact_text,$610/year; 50%; 10 minutes
+static_image,offer_mechanic,Commercial offer mechanic,dropdown,"none, discount, free_trial, free_quote, bundle, subscription, limited_time, guarantee, price_anchor, other"
+static_image,creative_archetype,Broad creative concept,dropdown,"product_hero, UGC_testimonial, talking_head, day_in_life, routine/GRWM, demo/how_to, myth_busting, founder_story, expert_explainer, meme/trend, comparison, before_after, graphic_card"
+static_image,aesthetic_style,Visual style,dropdown,"raw_UGC, polished_UGC, clean_wellness, clinical, cozy_home, mainstream_retail, luxury, minimalist, colorful_playful, editorial, corporate, meme_native"
+static_image,primary_emotion,Likely main emotion elicited,dropdown,"trust, calm, curiosity, aspiration, relief, urgency, confidence, desire, comfort, fear/anxiety, belonging, humor"
+static_image,trust_cue,Main trust signal,dropdown,"none, human_face, expert, certification, review, customer_count, demo, brand_familiarity, realism, data/number"
+static_image,claim_risk,Riskiness of claim/compliance sensitivity,dropdown,"low, medium, high, unclear"
+static_image,labeler_notes,Optional factual notes only; no performance hypothesis,free_text,Logo cropped; product partially obscured; text hard to read
+video_ad,creative_id,Unique creative identifier,free_text,vid_001
+video_ad,brand_or_account,Brand/account name if available,free_text,Brand X
+video_ad,product_or_offer,"Product, service, or offer visible/known",free_text,collagen powder / app / car insurance
+video_ad,category,Broad category,free_text,"beauty, fintech, food, insurance, app, retail"
+video_ad,platform,Platform/source,dropdown,"Meta, TikTok, YouTube, Pinterest, Display, Other"
+video_ad,video_duration_sec,Total duration in seconds,number,15
+video_ad,aspect_ratio,Observed aspect ratio,dropdown,"9:16, 4:5, 1:1, 16:9, other"
+video_ad,opening_hook_type,First 1-3 seconds strategy,dropdown,"problem, benefit, question, shock/surprise, visual_demo, testimonial, offer, aesthetic_scene, pattern_interrupt, unclear"
+video_ad,opening_visual,What appears in first frame / first 1-3 sec,free_text,person driving; product pour; large text card
+video_ad,main_text_exact,"Primary/largest on-screen text, word-for-word. Use > before the main headline if helpful.",exact_text,> Stop overpaying for car insurance
+video_ad,sub_text_exact,"Supporting on-screen text, word-for-word",exact_text,Join thousands saving up to $610/year
+video_ad,cta_text_exact,"CTA/button/end-card text, word-for-word",exact_text,Get my free quote
+video_ad,all_onscreen_text_exact,"All on-screen text across video, word-for-word, preserving sequence as much as possible",exact_text,"0:00 > Hook...
+0:05 Subtext...
+0:12 CTA..."
+video_ad,spoken_script_exact,Voiceover/talking script transcribed word-for-word; leave blank if no speech,exact_text,Are you still overpaying for...
+video_ad,captions_exact,Auto/manual captions transcribed word-for-word if visible,exact_text,same as spoken or visible caption lines
+video_ad,music_or_audio_type,Audio style,dropdown,"none, voiceover, talking_head, trending_audio, music, ASMR/sound_effects, mixed, unclear"
+video_ad,scene_count,Approximate number of distinct scenes/shots,number,4
+video_ad,pace,Editing pace,dropdown,"slow, moderate, fast"
+video_ad,editing_style,Editing structure,dropdown,"single_shot, jump_cuts, montage, split_screen, green_screen, screen_recording, animation, slideshow, mixed"
+video_ad,primary_subject,Most visually dominant subject over the video,dropdown,"product, person, text, environment, object/prop, before_after, mixed"
+video_ad,product_visibility,How visible the product/service is,dropdown,"none, implied, partial, clear, hero"
+video_ad,human_presence,Human visibility,dropdown,"none, face, hands_only, body_no_face, full_body, multiple_people"
+video_ad,setting,Observed setting/background,dropdown,"studio, home, kitchen, bathroom, car, office, outdoor, retail, gym, abstract, mixed, unclear"
+video_ad,props_present,Real-world props visible,free_text,coffee cup; laptop; car; phone
+video_ad,camera_style,Apparent capture style,dropdown,"phone_snapshot, selfie, handheld, tripod, studio, screen_recording, graphic_design, mixed"
+video_ad,visual_polish,Production feel,dropdown,"raw, realistic_polished, polished, studio, artificial/AI-looking"
+video_ad,dominant_color_1_hex,Most dominant color hex across frames,hex,#FFFFFF
+video_ad,dominant_color_2_hex,Second dominant color hex across frames,hex,#6D3FD1
+video_ad,dominant_color_3_hex,Third dominant color hex across frames,hex,#F5B82E
+video_ad,color_temperature,Overall color temperature,dropdown,"warm, cool, neutral, mixed"
+video_ad,message_type,Primary message strategy,dropdown,"benefit_led, problem_solution, offer_led, social_proof, educational, comparison, testimonial, routine_integration, authority_led, urgency_led"
+video_ad,core_claim,Plain-language summary of what the video claims,free_text,Save money by switching / improve skin / simplify workflow
+video_ad,benefit_type,Main benefit category,dropdown,"save_money, save_time, convenience, quality, performance, beauty, health/wellness, safety/security, status, entertainment, other"
+video_ad,proof_type,Main proof mechanism,dropdown,"none, number, review/rating, testimonial, customer_count, expert, certification, demo, before_after, comparison"
+video_ad,numbers_used_exact,Numbers shown/spoken exactly as written,exact_text,$610/year; 50%; 10 minutes
+video_ad,offer_mechanic,Commercial offer mechanic,dropdown,"none, discount, free_trial, free_quote, bundle, subscription, limited_time, guarantee, price_anchor, other"
+video_ad,creative_archetype,Broad creative concept,dropdown,"product_hero, UGC_testimonial, talking_head, day_in_life, routine/GRWM, demo/how_to, myth_busting, founder_story, expert_explainer, meme/trend, comparison, before_after, graphic_card"
+video_ad,aesthetic_style,Visual style,dropdown,"raw_UGC, polished_UGC, clean_wellness, clinical, cozy_home, mainstream_retail, luxury, minimalist, colorful_playful, editorial, corporate, meme_native"
+video_ad,primary_emotion,Likely main emotion elicited,dropdown,"trust, calm, curiosity, aspiration, relief, urgency, confidence, desire, comfort, fear/anxiety, belonging, humor"
+video_ad,trust_cue,Main trust signal,dropdown,"none, human_face, expert, certification, review, customer_count, demo, brand_familiarity, realism, data/number"
+video_ad,claim_risk,Riskiness of claim/compliance sensitivity,dropdown,"low, medium, high, unclear"
+video_ad,scene_transcript_compact,Scene-by-scene factual notes with timestamps; include visible actions/text/audio,exact_text,"0:00-0:03: woman holds product; text: ...
+0:04-0:08: pour demo; VO: ..."
+video_ad,labeler_notes,Optional factual notes only; no performance hypothesis,free_text,Text appears for <1 sec; product blurry
